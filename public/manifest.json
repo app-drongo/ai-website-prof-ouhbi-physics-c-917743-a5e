@@ -1,0 +1,16 @@
+{
+  "name": "Prof. Ouhbi Physics Courses",
+  "short_name": "Prof. Ouhbi Physics Courses",
+  "description": "Prof. Ouhbi Physics Courses - AI Generated Website",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

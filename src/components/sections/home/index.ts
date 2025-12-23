@@ -1,0 +1,4 @@
+export { default as Hero } from './Hero.js'
+export { default as About } from './About.js'
+export { default as Services } from './Services.js'
+export { default as Testimonials } from './Testimonials.js'
